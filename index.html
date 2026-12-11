@@ -59,6 +59,8 @@ header a,nav a{text-decoration:none}
 .pill.high{background:#111;color:var(--y)}.pill.med{background:#fff3a3;color:#5c4400}.pill.low{background:#ececec;color:#333}.pill.none{background:#e3f6ea;color:var(--ok)}
 .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:4px;vertical-align:1px}.tag.par{background:#111;color:var(--y)}.tag.ret{background:#ececec;color:#333}
 .wraptbl td,.wraptbl th{white-space:normal;vertical-align:top}.wraptbl td:first-child{white-space:nowrap}.wraptbl td:nth-child(3){white-space:nowrap}
+.evid{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:18px;align-items:start}.evtxt{background:var(--soft);border-radius:22px;padding:20px 24px;border-top:4px solid var(--y)}.evid figure{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.evid img{width:100%;border-radius:14px;border:1px solid var(--line)}.evid figcaption{grid-column:1/-1;font-size:12px;color:var(--mute)}
+@media(max-width:860px){.evid{grid-template-columns:1fr}}
 .legend2{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:13px;color:var(--mute)}
 ol.req{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px;counter-reset:r}
 ol.req li{background:var(--soft);border-radius:22px;padding:20px 22px 20px 64px;position:relative;counter-increment:r}
@@ -78,7 +80,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
 <body>
 <header class="top"><div class="wrap">
   <div class="brand"><i aria-hidden="true"></i>VHE <small>Asia grey-market survey</small></div>
-  <nav class="toc" aria-label="Sections"><a href="#gap"><span class="en">Gap</span><span class="vi">Chênh lệch</span></a><a href="#markets"><span class="en">Markets</span><span class="vi">Thị trường</span></a><a href="#models"><span class="en">Models</span><span class="vi">Model</span></a><a href="#sellers"><span class="en">Sellers</span><span class="vi">Người bán</span></a><a href="#asks"><span class="en">Requests</span><span class="vi">Đề xuất</span></a></nav>
+  <nav class="toc" aria-label="Sections"><a href="#gap"><span class="en">Gap</span><span class="vi">Chênh lệch</span></a><a href="#markets"><span class="en">Markets</span><span class="vi">Thị trường</span></a><a href="#vietnam"><span class="en">Vietnam</span><span class="vi">Việt Nam</span></a><a href="#models"><span class="en">Models</span><span class="vi">Model</span></a><a href="#sellers"><span class="en">Sellers</span><span class="vi">Người bán</span></a><a href="#asks"><span class="en">Requests</span><span class="vi">Đề xuất</span></a></nav>
   <div class="seg" role="group" aria-label="Language / Ngôn ngữ">
     <button type="button" data-l="en" aria-pressed="true">EN</button>
     <button type="button" data-l="vi" aria-pressed="false">VI</button>
@@ -92,7 +94,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
   <div class="kpis">
     <div class="kpi"><b>25/31</b><span><span class="en">SKUs below FCA net</span><span class="vi">SKU thấp hơn FCA net</span></span></div>
     <div class="kpi"><b><span class="en">−10.8%</span><span class="vi">−10,8%</span></b><span><span class="en">median gap vs FCA net</span><span class="vi">chênh trung vị so với FCA net</span></span></div>
-    <div class="kpi"><b>29/31</b><span><span class="en">SKUs cheapest in Hong Kong</span><span class="vi">SKU rẻ nhất tại Hồng Kông</span></span></div>
+    <div class="kpi"><b>10/10</b><span><span class="en">VN grey retail below VHG dealer price</span><span class="vi">mã grey tại VN bán dưới giá đại lý VHG</span></span></div>
     <div class="kpi"><b><span class="en">−$1,222</span><span class="vi">−1.222 USD</span></b><span><span class="en">Z9 gap per unit (−30%)</span><span class="vi">Z9 chênh mỗi máy (−30%)</span></span></div>
   </div>
 </div></div>
@@ -173,8 +175,75 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
   </div>
 </div></section>
 
+<section id="vietnam"><div class="wrap">
+  <h2><span class="num">03</span><span class="en">Vietnam: grey stock already sells below our dealer price</span><span class="vi">Việt Nam: hàng grey đã bán thấp hơn giá phân phối của VHG</span></h2>
+  <p id="c3t"><span class="en">Domestic grey prices collected by VHE in December 2026 for 10 Nikon codes, compared with VHG's distribution price to dealers. On <b>all 10</b>, the grey price to end users is below what an authorised dealer pays VHG: a median 16.7% lower. Grey dealers buy a median 25.6% below our dealer price.</span><span class="vi">Giá hàng grey trong nước VHE thu thập tháng 12/2026 cho 10 mã Nikon, so với giá VHG phân phối đến đại lý. Ở <b>cả 10 mã</b>, giá grey bán cho người dùng cuối thấp hơn giá đại lý chính hãng mua từ VHG, trung vị thấp hơn 16,7%. Đại lý hàng grey nhập vào thấp hơn giá phân phối của VHG trung vị 25,6%.</span></p>
+  <div class="card">
+  <div class="legend"><span><i style="background:var(--y)"></i><span class="en">Grey price to end users</span><span class="vi">Giá grey – người dùng cuối</span></span><span><i style="background:var(--y2)"></i><span class="en">Grey dealer buy price</span><span class="vi">Giá grey – đại lý nhập</span></span></div>
+  <svg viewBox="0 0 760 510" role="img" aria-labelledby="c3t" class="chart">
+<line x1="700.0" x2="700.0" y1="26" y2="500" class="axis"/><text x="695.0" y="20" text-anchor="end" class="muted"><tspan class="en">VHG price to dealers (0%)</tspan><tspan class="vi">Giá VHG phân phối đến đại lý (0%)</tspan></text>
+<g><title>Z5II body: grey end-user 28,000,000 VND (-29.6%), grey dealer 27,000,000 VND (-32.1%), VHG 39,764,000 VND</title><text x="240" y="57" text-anchor="end" class="lbl">Z5II body</text>
+<rect x="367.2" y="40" width="332.8" height="16" rx="3" class="bar"/><text x="361.2" y="53" text-anchor="end" class="val">-29.6%</text>
+<rect x="338.9" y="59" width="361.1" height="16" rx="3" class="bar2"/><text x="332.9" y="72" text-anchor="end" class="muted">-32.1%</text></g>
+<g><title>ZR body: grey end-user 34,000,000 VND (-27.0%), grey dealer 32,000,000 VND (-31.3%), VHG 46,592,000 VND</title><text x="240" y="103" text-anchor="end" class="lbl">ZR body</text>
+<rect x="396.0" y="86" width="304.0" height="16" rx="3" class="bar"/><text x="390.0" y="99" text-anchor="end" class="val">-27.0%</text>
+<rect x="347.7" y="105" width="352.3" height="16" rx="3" class="bar2"/><text x="341.7" y="118" text-anchor="end" class="muted">-31.3%</text></g>
+<g><title>NIKKOR Z 24-70mm f/2.8 S II: grey end-user 47,500,000 VND (-25.8%), grey dealer 43,000,000 VND (-32.8%), VHG 64,000,000 VND</title><text x="240" y="149" text-anchor="end" class="lbl">NIKKOR Z 24-70mm f/2.8 S II</text>
+<rect x="410.0" y="132" width="290.0" height="16" rx="3" class="bar"/><text x="404.0" y="145" text-anchor="end" class="val">-25.8%</text>
+<rect x="330.9" y="151" width="369.1" height="16" rx="3" class="bar2"/><text x="324.9" y="164" text-anchor="end" class="muted">-32.8%</text></g>
+<g><title>Z6III body: grey end-user 36,000,000 VND (-22.0%), grey dealer 34,500,000 VND (-25.2%), VHG 46,145,000 VND</title><text x="240" y="195" text-anchor="end" class="lbl">Z6III body</text>
+<rect x="452.7" y="178" width="247.3" height="16" rx="3" class="bar"/><text x="446.7" y="191" text-anchor="end" class="val">-22.0%</text>
+<rect x="416.1" y="197" width="283.9" height="16" rx="3" class="bar2"/><text x="410.1" y="210" text-anchor="end" class="muted">-25.2%</text></g>
+<g><title>Z8 body: grey end-user 61,000,000 VND (-19.3%), grey dealer 56,000,000 VND (-25.9%), VHG 75,600,000 VND</title><text x="240" y="241" text-anchor="end" class="lbl">Z8 body</text>
+<rect x="482.7" y="224" width="217.3" height="16" rx="3" class="bar"/><text x="476.7" y="237" text-anchor="end" class="val">-19.3%</text>
+<rect x="408.3" y="243" width="291.7" height="16" rx="3" class="bar2"/><text x="402.3" y="256" text-anchor="end" class="muted">-25.9%</text></g>
+<g><title>Z50II + 16-50 kit: grey end-user 22,500,000 VND (-14.1%), grey dealer 19,000,000 VND (-27.4%), VHG 26,180,000 VND</title><text x="240" y="287" text-anchor="end" class="lbl">Z50II + 16-50 kit</text>
+<rect x="541.9" y="270" width="158.1" height="16" rx="3" class="bar"/><text x="535.9" y="283" text-anchor="end" class="val">-14.1%</text>
+<rect x="391.5" y="289" width="308.5" height="16" rx="3" class="bar2"/><text x="385.5" y="302" text-anchor="end" class="muted">-27.4%</text></g>
+<g><title>NIKKOR Z 70-200mm f/2.8 VR S II: grey end-user 59,000,000 VND (-11.4%), grey dealer 55,000,000 VND (-17.4%), VHG 66,556,000 VND</title><text x="240" y="333" text-anchor="end" class="lbl">NIKKOR Z 70-200mm f/2.8 VR S II</text>
+<rect x="572.3" y="316" width="127.7" height="16" rx="3" class="bar"/><text x="566.3" y="329" text-anchor="end" class="val">-11.4%</text>
+<rect x="504.7" y="335" width="195.3" height="16" rx="3" class="bar2"/><text x="498.7" y="348" text-anchor="end" class="muted">-17.4%</text></g>
+<g><title>Z5IIc body: grey end-user 30,000,000 VND (-9.4%), grey dealer 28,500,000 VND (-14.0%), VHG 33,123,000 VND</title><text x="240" y="379" text-anchor="end" class="lbl">Z5IIc body</text>
+<rect x="593.9" y="362" width="106.1" height="16" rx="3" class="bar"/><text x="587.9" y="375" text-anchor="end" class="val">-9.4%</text>
+<rect x="543.0" y="381" width="157.0" height="16" rx="3" class="bar2"/><text x="537.0" y="394" text-anchor="end" class="muted">-14.0%</text></g>
+<g><title>Zf body: grey end-user 35,200,000 VND (-8.1%), grey dealer 32,000,000 VND (-16.4%), VHG 38,291,000 VND</title><text x="240" y="425" text-anchor="end" class="lbl">Zf body</text>
+<rect x="609.2" y="408" width="90.8" height="16" rx="3" class="bar"/><text x="603.2" y="421" text-anchor="end" class="val">-8.1%</text>
+<rect x="515.2" y="427" width="184.8" height="16" rx="3" class="bar2"/><text x="509.2" y="440" text-anchor="end" class="muted">-16.4%</text></g>
+<g><title>Z30 + 16-50 kit: grey end-user 14,000,000 VND (-4.1%), grey dealer 12,000,000 VND (-17.8%), VHG 14,600,000 VND</title><text x="240" y="471" text-anchor="end" class="lbl">Z30 + 16-50 kit</text>
+<rect x="653.8" y="454" width="46.2" height="16" rx="3" class="bar"/><text x="647.8" y="467" text-anchor="end" class="val">-4.1%</text>
+<rect x="499.7" y="473" width="200.3" height="16" rx="3" class="bar2"/><text x="493.7" y="486" text-anchor="end" class="muted">-17.8%</text></g>
+</svg>
+  <p class="cap"><span class="en">Source: VHE domestic grey price survey (SO SANH GIA GREY 12/2026) · % vs VHG distribution price to dealers.</span><span class="vi">Nguồn: khảo sát giá grey trong nước của VHE (SO SANH GIA GREY 12/2026) · % so với giá VHG phân phối đến đại lý.</span></p>
+  </div>
+  <div class="tw"><table>
+    <thead><tr><th>Code</th><th><span class="en">Product</span><span class="vi">Sản phẩm</span></th><th class="n"><span class="en">Grey dealer buy (M VND)</span><span class="vi">Grey – đại lý nhập (tr. VND)</span></th><th class="n"><span class="en">Grey end user (M VND)</span><span class="vi">Grey – người dùng cuối (tr. VND)</span></th><th class="n"><span class="en">VHG to dealers (M VND)</span><span class="vi">VHG phân phối đại lý (tr. VND)</span></th><th class="n"><span class="en">Grey dealer vs VHG</span><span class="vi">Grey đại lý vs VHG</span></th><th class="n"><span class="en">Grey end user vs VHG</span><span class="vi">Grey người dùng vs VHG</span></th></tr></thead>
+    <tbody>
+<tr><td>VOA170AG</td><td>Z5II body</td><td class="n">27</td><td class="n">28</td><td class="n">39.76</td><td class="n gap high">-32.1%</td><td class="n gap high">-29.6%</td></tr>
+<tr><td>VOA180AG</td><td>ZR body</td><td class="n">32</td><td class="n">34</td><td class="n">46.59</td><td class="n gap high">-31.3%</td><td class="n gap high">-27.0%</td></tr>
+<tr><td>JMA724DA</td><td>NIKKOR Z 24-70mm f/2.8 S II</td><td class="n">43</td><td class="n">47.5</td><td class="n">64</td><td class="n gap high">-32.8%</td><td class="n gap high">-25.8%</td></tr>
+<tr><td>VOA130AG</td><td>Z6III body</td><td class="n">34.5</td><td class="n">36</td><td class="n">46.15</td><td class="n gap high">-25.2%</td><td class="n gap high">-22.0%</td></tr>
+<tr><td>VOA100AG</td><td>Z8 body</td><td class="n">56</td><td class="n">61</td><td class="n">75.6</td><td class="n gap high">-25.9%</td><td class="n gap high">-19.3%</td></tr>
+<tr><td>VOK150UG</td><td>Z50II + 16-50 kit</td><td class="n">19</td><td class="n">22.5</td><td class="n">26.18</td><td class="n gap high">-27.4%</td><td class="n gap med">-14.1%</td></tr>
+<tr><td>JMA726DA</td><td>NIKKOR Z 70-200mm f/2.8 VR S II</td><td class="n">55</td><td class="n">59</td><td class="n">66.56</td><td class="n gap high">-17.4%</td><td class="n gap med">-11.4%</td></tr>
+<tr><td>VOA220AG</td><td>Z5IIc body</td><td class="n">28.5</td><td class="n">30</td><td class="n">33.12</td><td class="n gap high">-14.0%</td><td class="n gap med">-9.4%</td></tr>
+<tr><td>VOA120AG</td><td>Zf body</td><td class="n">32</td><td class="n">35.2</td><td class="n">38.29</td><td class="n gap high">-16.4%</td><td class="n gap med">-8.1%</td></tr>
+<tr><td>VOK110RG</td><td>Z30 + 16-50 kit</td><td class="n">12</td><td class="n">14</td><td class="n">14.6</td><td class="n gap high">-17.8%</td><td class="n gap med">-4.1%</td></tr>
+    </tbody></table></div>
+  <div class="evid">
+    <div class="evtxt">
+      <b><span class="en">Evidence from the Vietnamese market</span><span class="vi">Dẫn chứng từ thị trường Việt Nam</span></b>
+      <ul class="pts">
+        <li><span class="en"><b>Nippon Camera</b> (Hanoi, Ho Chi Minh City, Buon Ma Thuot, Nha Trang) publishes a grey price list: Zf black 35.2M, Z50II + 16-50 22.5M, Z6III 38M, Z8 61M, Z9 84M, 24-70mm f/2.8 S II 47.5M, 70-200mm f/2.8 VR S II 59M VND.</span><span class="vi"><b>Nippon Camera</b> (Hà Nội, TP.HCM, Buôn Ma Thuột, Nha Trang) đăng bảng giá hàng grey: Zf đen 35,2 tr, Z50II + 16-50 22,5 tr, Z6III 38 tr, Z8 61 tr, Z9 84 tr, 24-70mm f/2.8 S II 47,5 tr, 70-200mm f/2.8 VR S II 59 tr VND.</span></li>
+        <li><span class="en">Photography group posts, Nov–Dec 2026: sellers say a new-in-box Z5II grey unit is “nowhere near 30 million”, and that the market no longer absorbs Z6III at 38M, with grey offers around 35M.</span><span class="vi">Bài đăng trong các hội nhóm nhiếp ảnh tháng 11–12/2026: người bán nói Z5II mới đập hộp hàng grey “còn lâu mới tới 3 chục”, và thị trường không còn hấp thụ Z6III ở mức 38 tr, hàng grey chào khoảng 35 tr.</span></li>
+        <li><span class="en">Grey dealer buy prices in Vietnam (e.g. Z6III 34.5M, Z5II 27M VND) are in line with the Hong Kong parallel prices in section 01, which points to Hong Kong parallel import as the supply route.</span><span class="vi">Giá đại lý grey nhập tại Việt Nam (ví dụ Z6III 34,5 tr, Z5II 27 tr VND) tương đương giá hàng xách tay Hồng Kông ở mục 01, cho thấy nguồn cung đi từ hàng xách tay HK.</span></li>
+      </ul>
+    </div>
+    <figure><img src="assets/vn-nippon-1.jpg" alt="Nippon Camera grey price list, part 1" loading="lazy"><img src="assets/vn-nippon-2.jpg" alt="Nippon Camera grey price list, part 2" loading="lazy"><figcaption><span class="en">Nippon Camera price list, screenshot provided by VHE</span><span class="vi">Bảng giá Nippon Camera, ảnh chụp do VHE cung cấp</span></figcaption></figure>
+  </div>
+</div></section>
+
 <section id="sellers" class="wraptbl"><div class="wrap">
-  <h2><span class="num">03</span><span class="en">Who sells at these prices</span><span class="vi">Ai đang bán ở các mức giá này</span></h2>
+  <h2><span class="num">04</span><span class="en">Who sells at these prices</span><span class="vi">Ai đang bán ở các mức giá này</span></h2>
   <p><span class="en">Every price in this report is a public retail listing. The table shows who lists it and whether the stock is official or parallel import. Checked on each site on 11 Dec 2026.</span><span class="vi">Mọi giá trong báo cáo là giá niêm yết bán lẻ công khai. Bảng dưới cho biết ai đăng bán và hàng là chính hãng hay xách tay/nhập song song. Kiểm tra trên từng trang ngày 11/12/2026.</span></p>
   <div class="tw"><table>
     <thead><tr><th><span class="en">Site</span><span class="vi">Trang</span></th><th><span class="en">Who sells</span><span class="vi">Ai bán</span></th><th><span class="en">Stock type</span><span class="vi">Loại hàng</span></th><th><span class="en">What we found</span><span class="vi">Điều tìm thấy</span></th></tr></thead>
@@ -193,7 +262,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
 </div></section>
 
 <section id="models"><div class="wrap">
-  <h2><span class="num">04</span><span class="en">Model-by-model assessment</span><span class="vi">Đánh giá từng model</span></h2>
+  <h2><span class="num">05</span><span class="en">Model-by-model assessment</span><span class="vi">Đánh giá từng model</span></h2>
   <p><span class="en">8 SKUs carry high grey risk, 14 medium, 3 low and 6 none. Sorted from the largest gap. Each source opens the listing used.</span><span class="vi">8 SKU rủi ro cao, 14 trung bình, 3 thấp, 6 không rủi ro. Sắp xếp từ chênh lệch lớn nhất. Mỗi link mở đúng trang giá đã dùng.</span></p>
   <div class="legend2"><span class="pill high"><span class="en">High</span><span class="vi">Cao</span></span><span class="en">15%+ below FCA net</span><span class="vi">rẻ hơn FCA net từ 15%</span> <span class="pill med"><span class="en">Medium</span><span class="vi">Trung bình</span></span>5–15% <span class="pill low"><span class="en">Low</span><span class="vi">Thấp</span></span>0–5% <span class="pill none"><span class="en">None</span><span class="vi">Không</span></span><span class="en">at or above</span><span class="vi">bằng hoặc cao hơn</span></div>
   <div class="tw"><table>
@@ -234,8 +303,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
 </div></section>
 
 <section id="asks"><div class="wrap">
-  <h2><span class="num">05</span><span class="en">Requests to Nikon Singapore</span><span class="vi">Đề xuất gửi Nikon Singapore</span></h2>
-  <div class="impact"><span class="en">Retail prices in Hong Kong, Japan, China and Taiwan are below VHE's FCA net on 25 of 31 Nikon Z SKUs, by a median 10.8%, and grey importers buy below retail. VHE requests Nikon to close this price gap.</span><span class="vi">Giá bán lẻ ở Hồng Kông, Nhật, Trung Quốc và Đài Loan thấp hơn FCA net của VHE ở 25/31 SKU Nikon Z, trung vị 10,8%, và nhà nhập hàng grey còn mua dưới giá bán lẻ. VHE đề nghị Nikon xử lý khoảng chênh lệch giá này.</span></div>
+  <h2><span class="num">06</span><span class="en">Requests to Nikon Singapore</span><span class="vi">Đề xuất gửi Nikon Singapore</span></h2>
+  <div class="impact"><span class="en">Retail prices in Hong Kong, Japan, China and Taiwan are below VHE's FCA net on 25 of 31 Nikon Z SKUs, by a median 10.8%, and grey importers buy below retail. In Vietnam, grey stock already sells to end users below VHG's price to dealers on all 10 sampled codes. VHE requests Nikon to close this price gap.</span><span class="vi">Giá bán lẻ ở Hồng Kông, Nhật, Trung Quốc và Đài Loan thấp hơn FCA net của VHE ở 25/31 SKU Nikon Z, trung vị 10,8%, và nhà nhập hàng grey còn mua dưới giá bán lẻ. Tại Việt Nam, hàng grey đã bán cho người dùng cuối thấp hơn giá VHG phân phối đến đại lý ở cả 10 mã khảo sát. VHE đề nghị Nikon xử lý khoảng chênh lệch giá này.</span></div>
   <ol class="req">
     <li><b><span class="en">Lower FCA on the 8 high-risk SKUs</span><span class="vi">Giảm FCA cho 8 SKU rủi ro cao</span></b><br><span class="en">Bring FCA net to at least the Hong Kong parallel-import price, starting with Z30, Z50II kits and Z9 (up to 37% gap).</span><span class="vi">Đưa FCA net về tối thiểu ngang giá hàng xách tay HK, ưu tiên Z30, các kit Z50II và Z9 (chênh tới 37%).</span></li>
     <li><b><span class="en">Price support on the 14 medium-risk SKUs</span><span class="vi">Hỗ trợ giá cho 14 SKU rủi ro trung bình</span></b><br><span class="en">Close the remaining 5–15% gap with additional rebate or price protection.</span><span class="vi">Bù phần chênh 5–15% còn lại bằng rebate thêm hoặc bảo vệ giá.</span></li>
@@ -245,7 +314,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
 </div></section>
 
 <section id="method"><div class="wrap">
-  <h2><span class="num">06</span><span class="en">Scope and method</span><span class="vi">Phạm vi và phương pháp</span></h2>
+  <h2><span class="num">07</span><span class="en">Scope and method</span><span class="vi">Phạm vi và phương pháp</span></h2>
   <div class="method">
     <div><ul class="pts">
       <li><b><span class="en">Sites</span><span class="vi">Trang</span>:</b> <a href="https://www.price.com.hk" target="_blank" rel="noopener">Price.com.hk</a> (HK, 水貨), <a href="https://kakaku.com" target="_blank" rel="noopener">Kakaku</a> (JP), <a href="https://www.smzdm.com" target="_blank" rel="noopener">SMZDM</a> (CN), <a href="https://tw.buy.yahoo.com" target="_blank" rel="noopener">Yahoo TW</a>, <a href="https://www.momoshop.com.tw" target="_blank" rel="noopener">momo</a> (TW).</li>
@@ -259,8 +328,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--y);outline-offset:2
 </div></section>
 
 <section id="appendix"><div class="wrap">
-  <h2><span class="num">07</span><span class="en">Appendix: full price matrix</span><span class="vi">Phụ lục: bảng giá đầy đủ</span></h2>
-  <p><span class="en">USD price per market, local price below. Each figure links to its listing. Download:</span><span class="vi">Giá USD theo từng thị trường, giá nội tệ bên dưới. Mỗi số có link tới trang gốc. Tải về:</span> <a href="data/prices.csv">prices.csv</a> · <a href="data/Gia-grey-Nikon-theo-web-2026-12-11.xlsx">.xlsx</a></p>
+  <h2><span class="num">08</span><span class="en">Appendix: full price matrix</span><span class="vi">Phụ lục: bảng giá đầy đủ</span></h2>
+  <p><span class="en">USD price per market, local price below. Each figure links to its listing. Download:</span><span class="vi">Giá USD theo từng thị trường, giá nội tệ bên dưới. Mỗi số có link tới trang gốc. Tải về:</span> <a href="data/prices.csv">prices.csv</a> · <a href="data/Gia-grey-Nikon-theo-web-2026-12-11.xlsx">.xlsx</a> · <a href="data/vietnam-grey.csv">vietnam-grey.csv</a></p>
   <div class="tw"><table>
     <thead><tr><th>Model</th><th class="n">FCA net</th><th class="n">Hong Kong</th><th class="n">Japan</th><th class="n">China</th><th class="n">Taiwan · Yahoo</th><th class="n">Taiwan · momo</th></tr></thead>
     <tbody>
